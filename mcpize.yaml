@@ -1,0 +1,14 @@
+name: pipedrive-complete
+display_name: "Pipedrive Complete"
+description: "Complete Pipedrive MCP server. Manage deals, contacts, activities, pipelines, and generate reports — all from your AI assistant."
+tagline: "Stop manually updating your Pipedrive pipeline."
+version: 1
+runtime: typescript
+env:
+  - name: PIPEDRIVE_API_TOKEN
+    description: Pipedrive API token
+    required: true
+  - name: PIPEDRIVE_COMPANY_DOMAIN
+    description: Your Pipedrive company domain (e.g. mycompany)
+    required: true
+tags: [pipedrive, crm, sales, deals, pipeline, contacts, automation]
